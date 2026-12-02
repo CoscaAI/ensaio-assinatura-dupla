@@ -1,0 +1,2 @@
+signatario-a ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBODAzkEjPAfX4/uEl3ZswZFoSrhAGxi5vCy3Hmp2gEC ensaio-chave-a
+signatario-b ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFQaFXPLT/EvC0zRZO5AeYKiwlka4vZTS7XXAwqs5ViF ensaio-chave-b
